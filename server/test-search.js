@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 const Product = require('./models/Product');
 
-mongoose.connect('mongodb+srv://9162sh531390:she123@coding.3dqkqvw.mongodb.net/testingn?retryWrites=true&w=majority&appName=coding').then(async () => {
+mongoose.connect('').then(async () => {
     const input = { query: "shirts", maxPrice: 1000 };
     let queryObj = {};
     if (input.query) {
